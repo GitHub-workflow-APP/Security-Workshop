@@ -5,7 +5,7 @@ Pre-requisites:
 1. Sign-up for a Developer Org at [sfdc.co/devorg](sfdc.co/devorg)
 
 1. Setup Developer Tools as explained in [sfdc.co/setupdevtools](sfdc.co/setupdevtools)
-
+d
 1. Clone the repo:
 
    ```
